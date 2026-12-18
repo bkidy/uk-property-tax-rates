@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.0.0",
+  "maintainer": "AssetCasa",
+  "homepage": "https://www.assetcasa.com/",
+  "disclaimer": "Informational dataset compiled from published GOV.UK, HMRC and Bank of England primary sources. Not regulated UK legal, tax or mortgage advice.",
+  "sdltResidentialEnglandNI": {
+    "id": "sdlt-england-ni-2025-04-01",
+    "effectiveFrom": "2025-04-01",
+    "checkedAt": "2026-09-07",
+    "currency": "GBP",
+    "bands": [
+      {
+        "limit": 125000,
+        "ratePercent": 0
+      },
+      {
+        "limit": 250000,
+        "ratePercent": 2
+      },
+      {
+        "limit": 925000,
+        "ratePercent": 5
+      },
+      {
+        "limit": 1500000,
+        "ratePercent": 10
+      },
+      {
+        "limit": null,
+        "ratePercent": 12
+      }
+    ],
+    "firstTimeBuyer": {
+      "maxPrice": 500000,
+      "nilRateLimit": 300000,
+      "reducedRate": 5
+    },
+    "additionalPropertySurchargePercent": 5,
+    "nonResidentSurchargePercent": 2,
+    "sources": [
+      {
+        "label": "GOV.UK residential rates",
+        "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+      },
+      {
+        "label": "GOV.UK non-resident rules",
+        "url": "https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents"
+      }
+    ],
+    "note": "England and Northern Ireland only. Scotland uses LBTT; Wales uses LTT."
+  },
+  "sdltCommercialEnglandNI": {
+    "id": "sdlt-non-residential-2016-03-17",
+    "effectiveFrom": "2016-03-17",
+    "checkedAt": "2026-09-07",
+    "currency": "GBP",
+    "bands": [
+      {
+        "limit": 150000,
+        "ratePercent": 0
+      },
+      {
+        "limit": 250000,
+        "ratePercent": 2
+      },
+      {
+        "limit": null,
+        "ratePercent": 5
+      }
+    ],
+    "sources": [
+      {
+        "label": "GOV.UK non-residential rates",
+        "url": "https://www.gov.uk/stamp-duty-land-tax/nonresidential-and-mixed-rates"
+      }
+    ]
+  },
+  "btlAndSpvTax": {
+    "id": "uk-btl-spv-2026-2027",
+    "version": "2026/27 & 2027/28",
+    "effectiveFrom": "2026-04-06",
+    "checkedAt": "2026-12-16",
+    "sources": [
+      {
+        "label": "GOV.UK Corporation Tax rates",
+        "url": "https://www.gov.uk/corporation-tax-rates"
+      },
+      {
+        "label": "GOV.UK Corporation Tax Marginal Relief",
+        "url": "https://www.gov.uk/guidance/corporation-tax-marginal-relief"
+      },
+      {
+        "label": "GOV.UK Section 24 landlord finance-cost relief",
+        "url": "https://www.gov.uk/guidance/changes-to-tax-relief-for-residential-landlords-how-its-worked-out-including-case-studies"
+      },
+      {
+        "label": "GOV.UK Budget 2026 OOTLAR Annex A",
+        "url": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+      },
+      {
+        "label": "GOV.UK Tax on dividends",
+        "url": "https://www.gov.uk/tax-on-dividends"
+      },
+      {
+        "label": "GOV.UK SDLT for corporate bodies",
+        "url": "https://www.gov.uk/guidance/stamp-duty-land-tax-corporate-bodies"
+      },
+      {
+        "label": "GOV.UK ATED basics",
+        "url": "https://www.gov.uk/guidance/annual-tax-on-enveloped-dwellings-the-basics"
+      }
+    ],
+    "personalPropertyTaxRates": {
+      "2026/27": {
+        "basic": 20,
+        "higher": 40,
+        "additional": 45,
+        "financeCostCreditRate": 20
+      },
+      "2027/28": {
+        "basic": 24,
+        "higher": 44,
+        "additional": 49,
+        "financeCostCreditRate": 24
+      }
+    },
+    "corporationTax": {
+      "smallProfitsLimit": 50000,
+      "mainRateLimit": 250000,
+      "smallProfitsRate": 19,
+      "mainRate": 25,
+      "marginalReliefFractionNumerator": 3,
+      "marginalReliefFractionDenominator": 200
+    },
+    "dividendTax": {
+      "taxYear": "2026/27",
+      "allowance": 500,
+      "rates": {
+        "basic": 10.75,
+        "higher": 35.75,
+        "additional": 39.35
+      }
+    },
+    "corporateSurchargeThreshold": 40000,
+    "atedThreshold": 500000,
+    "corporateFlatSdltRate": 17,
+    "currency": "GBP"
+  },
+  "capitalGainsTaxResidential": {
+    "id": "uk-cgt-residential-2025-2027",
+    "version": "2025/26 & 2026/27",
+    "effectiveFrom": "2025-04-06",
+    "checkedAt": "2026-12-16",
+    "sources": [
+      {
+        "label": "GOV.UK Capital Gains Tax rates",
+        "url": "https://www.gov.uk/capital-gains-tax/rates"
+      },
+      {
+        "label": "GOV.UK Capital Gains Tax allowances",
+        "url": "https://www.gov.uk/capital-gains-tax/allowances"
+      },
+      {
+        "label": "GOV.UK Tax when you sell your home (PRR)",
+        "url": "https://www.gov.uk/tax-sell-home"
+      },
+      {
+        "label": "GOV.UK Report and pay CGT on UK property (60 days)",
+        "url": "https://www.gov.uk/report-and-pay-your-capital-gains-tax/if-you-sold-a-property-in-the-uk-on-or-after-6-april-2020"
+      },
+      {
+        "label": "GOV.UK CGT for non-UK residents",
+        "url": "https://www.gov.uk/guidance/capital-gains-tax-for-non-residents-uk-residential-property"
+      }
+    ],
+    "annualExemptAmount": 3000,
+    "personalAllowance": 12570,
+    "personalAllowanceTaperStart": 100000,
+    "basicRateBandWidth": 37700,
+    "residentialBasicRate": 18,
+    "residentialHigherRate": 24,
+    "finalPeriodExemptionMonths": 9,
+    "reportingDeadlineDays": 60,
+    "nrcgtRebasingDate": "2015-04-06",
+    "currency": "GBP"
+  },
+  "inheritanceTax": {
+    "id": "iht-2026-27",
+    "version": "2026/27",
+    "checkedAt": "2026-12-13",
+    "nilRateBand": 325000,
+    "residenceNilRateBand": 175000,
+    "taperThreshold": 2000000,
+    "standardRate": 0.4,
+    "reducedRate": 0.36,
+    "charityThreshold": 0.1,
+    "sources": [
+      {
+        "label": "GOV.UK Inheritance Tax: thresholds, rules and allowances",
+        "url": "https://www.gov.uk/inheritance-tax"
+      },
+      {
+        "label": "GOV.UK Passing on a home",
+        "url": "https://www.gov.uk/inheritance-tax/passing-on-home"
+      },
+      {
+        "label": "GOV.UK Inheritance Tax thresholds and interest rates",
+        "url": "https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates"
+      }
+    ],
+    "currency": "GBP",
+    "giftTaperRates": {
+      "none": 0,
+      "0-3": 0.4,
+      "3-4": 0.32,
+      "4-5": 0.24,
+      "5-6": 0.16,
+      "6-7": 0.08,
+      "over7": 0
+    },
+    "nonLongTermResidentSpouseExemptionCap": 325000,
+    "instalmentInterestRate": 0.08,
+    "instalmentInterestRateFrom": "2026-11-24"
+  },
+  "bankOfEnglandBankRate": {
+    "checkedAt": "2026-12-13",
+    "source": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
+    "history": [
+      {
+        "id": "2026-11-05",
+        "from": "5 Nov 2026",
+        "until": "present",
+        "rate": 4,
+        "effectiveFrom": "2026-11-05"
+      },
+      {
+        "id": "2025-12-18",
+        "from": "18 Dec 2025",
+        "until": "4 Nov 2026",
+        "rate": 3.75,
+        "effectiveFrom": "2025-12-18",
+        "effectiveTo": "2026-11-04"
+      },
+      {
+        "id": "2025-08-07",
+        "from": "7 Aug 2025",
+        "until": "17 Dec 2025",
+        "rate": 4,
+        "effectiveFrom": "2025-08-07",
+        "effectiveTo": "2025-12-17"
+      },
+      {
+        "id": "2025-05-08",
+        "from": "8 May 2025",
+        "until": "6 Aug 2025",
+        "rate": 4.25,
+        "effectiveFrom": "2025-05-08",
+        "effectiveTo": "2025-08-06"
+      },
+      {
+        "id": "2025-02-06",
+        "from": "6 Feb 2025",
+        "until": "7 May 2025",
+        "rate": 4.5,
+        "effectiveFrom": "2025-02-06",
+        "effectiveTo": "2025-05-07"
+      },
+      {
+        "id": "2024-11-07",
+        "from": "7 Nov 2024",
+        "until": "5 Feb 2025",
+        "rate": 4.75,
+        "effectiveFrom": "2024-11-07",
+        "effectiveTo": "2025-02-05"
+      },
+      {
+        "id": "2024-08-01",
+        "from": "1 Aug 2024",
+        "until": "6 Nov 2024",
+        "rate": 5,
+        "effectiveFrom": "2024-08-01",
+        "effectiveTo": "2024-11-06"
+      },
+      {
+        "id": "2023-08-03",
+        "from": "3 Aug 2023",
+        "until": "31 Jul 2024",
+        "rate": 5.25,
+        "effectiveFrom": "2023-08-03",
+        "effectiveTo": "2024-07-31"
+      },
+      {
+        "id": "2023-06-22",
+        "from": "22 Jun 2023",
+        "until": "2 Aug 2023",
+        "rate": 5,
+        "effectiveFrom": "2023-06-22",
+        "effectiveTo": "2023-08-02"
+      },
+      {
+        "id": "2023-05-11",
+        "from": "11 May 2023",
+        "until": "21 Jun 2023",
+        "rate": 4.5,
+        "effectiveFrom": "2023-05-11",
+        "effectiveTo": "2023-06-21"
+      },
+      {
+        "id": "2023-03-23",
+        "from": "23 Mar 2023",
+        "until": "10 May 2023",
+        "rate": 4.25,
+        "effectiveFrom": "2023-03-23",
+        "effectiveTo": "2023-05-10"
+      },
+      {
+        "id": "2023-02-02",
+        "from": "2 Feb 2023",
+        "until": "22 Mar 2023",
+        "rate": 4,
+        "effectiveFrom": "2023-02-02",
+        "effectiveTo": "2023-03-22"
+      },
+      {
+        "id": "2022-12-15",
+        "from": "15 Dec 2022",
+        "until": "1 Feb 2023",
+        "rate": 3.5,
+        "effectiveFrom": "2022-12-15",
+        "effectiveTo": "2023-02-01"
+      },
+      {
+        "id": "2022-11-03",
+        "from": "3 Nov 2022",
+        "until": "14 Dec 2022",
+        "rate": 3,
+        "effectiveFrom": "2022-11-03",
+        "effectiveTo": "2022-12-14"
+      },
+      {
+        "id": "2022-09-22",
+        "from": "22 Sep 2022",
+        "until": "2 Nov 2022",
+        "rate": 2.25,
+        "effectiveFrom": "2022-09-22",
+        "effectiveTo": "2022-11-02"
+      },
+      {
+        "id": "2022-08-04",
+        "from": "4 Aug 2022",
+        "until": "21 Sep 2022",
+        "rate": 1.75,
+        "effectiveFrom": "2022-08-04",
+        "effectiveTo": "2022-09-21"
+      },
+      {
+        "id": "2022-06-16",
+        "from": "16 Jun 2022",
+        "until": "3 Aug 2022",
+        "rate": 1.25,
+        "effectiveFrom": "2022-06-16",
+        "effectiveTo": "2022-08-03"
+      },
+      {
+        "id": "2022-05-05",
+        "from": "5 May 2022",
+        "until": "15 Jun 2022",
+        "rate": 1,
+        "effectiveFrom": "2022-05-05",
+        "effectiveTo": "2022-06-15"
+      },
+      {
+        "id": "2022-03-17",
+        "from": "17 Mar 2022",
+        "until": "4 May 2022",
+        "rate": 0.75,
+        "effectiveFrom": "2022-03-17",
+        "effectiveTo": "2022-05-04"
+      },
+      {
+        "id": "2022-02-03",
+        "from": "3 Feb 2022",
+        "until": "16 Mar 2022",
+        "rate": 0.5,
+        "effectiveFrom": "2022-02-03",
+        "effectiveTo": "2022-03-16"
+      },
+      {
+        "id": "2021-12-16",
+        "from": "16 Dec 2021",
+        "until": "2 Feb 2022",
+        "rate": 0.25,
+        "effectiveFrom": "2021-12-16",
+        "effectiveTo": "2022-02-02"
+      },
+      {
+        "id": "2020-03-19",
+        "from": "19 Mar 2020",
+        "until": "15 Dec 2021",
+        "rate": 0.1,
+        "effectiveFrom": "2020-03-19",
+        "effectiveTo": "2021-12-15"
+      },
+      {
+        "id": "2020-03-11",
+        "from": "11 Mar 2020",
+        "until": "18 Mar 2020",
+        "rate": 0.25,
+        "effectiveFrom": "2020-03-11",
+        "effectiveTo": "2020-03-18"
+      }
+    ]
+  }
+}
